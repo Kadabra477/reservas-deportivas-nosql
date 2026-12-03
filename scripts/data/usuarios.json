@@ -1,0 +1,112 @@
+[
+  {
+    "_id": "usuario_001",
+    "nombre": "Lucía",
+    "apellido": "Giménez",
+    "email": "lucia.gimenez@ejemplo.test",
+    "telefono": "2615000101",
+    "rol": "CLIENTE",
+    "perfilDeportivo": {
+      "deportePreferido": "FUTBOL",
+      "posicionHabitual": "Mediocampista",
+      "nivel": "INTERMEDIO"
+    },
+    "mediosPagoGuardados": ["Mercado Pago", "Efectivo"]
+  },
+  {
+    "_id": "usuario_002",
+    "nombre": "Mateo",
+    "apellido": "Quiroga",
+    "email": "mateo.quiroga@ejemplo.test",
+    "telefono": "2615000102",
+    "rol": "CLIENTE",
+    "perfilDeportivo": {
+      "deportePreferido": "PADEL",
+      "posicionHabitual": "Drive",
+      "nivel": "COMPETITIVO"
+    },
+    "mediosPagoGuardados": ["Tarjeta Débito"]
+  },
+  {
+    "_id": "usuario_003",
+    "nombre": "Carlos",
+    "apellido": "Benítez",
+    "email": "carlos.benitez@ejemplo.test",
+    "telefono": "2615000103",
+    "rol": "ADMINISTRADOR",
+    "cuitFacturacion": "20-00000103-4",
+    "complejosAdministrados": ["complejo_001", "complejo_002"]
+  },
+  {
+    "_id": "usuario_004",
+    "nombre": "Valentina",
+    "apellido": "Sosa",
+    "email": "valentina.sosa@ejemplo.test",
+    "telefono": "2615000104",
+    "rol": "CLIENTE",
+    "perfilDeportivo": {
+      "deportePreferido": "FUTBOL",
+      "posicionHabitual": "Delantera",
+      "nivel": "AMATEUR"
+    },
+    "mediosPagoGuardados": ["Transferencia", "Mercado Pago", "Efectivo"]
+  },
+  {
+    "_id": "usuario_005",
+    "nombre": "Tomás",
+    "apellido": "Aguirre",
+    "email": "tomas.aguirre@ejemplo.test",
+    "telefono": "2615000105",
+    "rol": "CLIENTE"
+  },
+  {
+    "_id": "usuario_006",
+    "nombre": "Sofía",
+    "apellido": "Mendoza",
+    "email": "sofia.mendoza@ejemplo.test",
+    "telefono": "2615000106",
+    "rol": "ADMINISTRADOR",
+    "cuitFacturacion": "27-00000106-9",
+    "complejosAdministrados": ["complejo_003", "complejo_004", "complejo_005"]
+  },
+  {
+    "_id": "usuario_007",
+    "nombre": "Nicolás",
+    "apellido": "Peralta",
+    "email": "nicolas.peralta@ejemplo.test",
+    "telefono": "2615000107",
+    "rol": "CLIENTE",
+    "perfilDeportivo": {
+      "deportePreferido": "BASQUET",
+      "posicionHabitual": "Base",
+      "nivel": "INTERMEDIO"
+    }
+  },
+  {
+    "_id": "usuario_008",
+    "nombre": "Camila",
+    "apellido": "Rojas",
+    "email": "camila.rojas@ejemplo.test",
+    "telefono": "2615000108",
+    "rol": "CLIENTE",
+    "mediosPagoGuardados": ["Efectivo"]
+  },
+  {
+    "_id": "usuario_009",
+    "nombre": "Martín",
+    "apellido": "Correa",
+    "email": "martin.correa@ejemplo.test",
+    "telefono": "2615000109",
+    "rol": "ADMINISTRADOR",
+    "cuitFacturacion": "20-00000109-1",
+    "complejosAdministrados": ["complejo_006", "complejo_007", "complejo_008", "complejo_009", "complejo_010"]
+  },
+  {
+    "_id": "usuario_010",
+    "nombre": "Julieta",
+    "apellido": "Vega",
+    "email": "julieta.vega@ejemplo.test",
+    "telefono": "2615000110",
+    "rol": "CLIENTE"
+  }
+]

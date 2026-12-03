@@ -1,0 +1,275 @@
+[
+  {
+    "_id": "reserva_001",
+    "usuarioId": "usuario_001",
+    "canchaId": "cancha_001",
+    "complejoId": "complejo_001",
+    "fecha": "2026-10-12",
+    "horario": {
+      "inicio": "18:00",
+      "fin": "19:00"
+    },
+    "cancha": {
+      "nombre": "Cancha 1 - Principal",
+      "deporte": "FUTBOL",
+      "tipo": "FUTBOL_5"
+    },
+    "complejo": {
+      "nombre": "Complejo Deportivo Los Andes"
+    },
+    "precio": 18000,
+    "estado": "PENDIENTE",
+    "fechaCreacion": "2026-10-05T14:20:00Z"
+  },
+  {
+    "_id": "reserva_002",
+    "usuarioId": "usuario_002",
+    "canchaId": "cancha_004",
+    "complejoId": "complejo_003",
+    "fecha": "2026-10-12",
+    "horario": {
+      "inicio": "19:00",
+      "fin": "20:00"
+    },
+    "cancha": {
+      "nombre": "Pádel Cristal 1",
+      "deporte": "PADEL",
+      "tipo": "PADEL_DOBLES"
+    },
+    "complejo": {
+      "nombre": "Arena Sur Club"
+    },
+    "precio": 14000,
+    "estado": "CONFIRMADA",
+    "serviciosAdicionales": ["Alquiler de 2 paletas", "Tubo de pelotas"],
+    "pago": {
+      "metodo": "Mercado Pago",
+      "estadoPago": "SEÑA_ABONADA",
+      "senaAbonada": 7000,
+      "moneda": "ARS"
+    },
+    "fechaCreacion": "2026-10-04T11:00:00Z"
+  },
+  {
+    "_id": "reserva_003",
+    "usuarioId": "usuario_004",
+    "canchaId": "cancha_003",
+    "complejoId": "complejo_002",
+    "fecha": "2026-10-13",
+    "horario": {
+      "inicio": "20:00",
+      "fin": "21:00"
+    },
+    "cancha": {
+      "nombre": "Cancha Central F7",
+      "deporte": "FUTBOL",
+      "tipo": "FUTBOL_7"
+    },
+    "complejo": {
+      "nombre": "Predio Parque Central"
+    },
+    "precio": 24000,
+    "estado": "CONFIRMADA",
+    "fechaCreacion": "2026-10-06T16:45:00Z"
+  },
+  {
+    "_id": "reserva_004",
+    "usuarioId": "usuario_001",
+    "canchaId": "cancha_002",
+    "complejoId": "complejo_001",
+    "fecha": "2026-10-14",
+    "horario": {
+      "inicio": "21:00",
+      "fin": "22:00"
+    },
+    "cancha": {
+      "nombre": "Cancha 2 - Techada",
+      "deporte": "FUTBOL",
+      "tipo": "FUTBOL_5"
+    },
+    "complejo": {
+      "nombre": "Complejo Deportivo Los Andes"
+    },
+    "precio": 21000,
+    "estado": "CONFIRMADA",
+    "serviciosAdicionales": ["Pecheras", "Pelota N5"],
+    "pago": {
+      "metodo": "Transferencia",
+      "estadoPago": "PAGADO_TOTAL",
+      "senaAbonada": 21000,
+      "moneda": "ARS"
+    },
+    "fechaCreacion": "2026-10-06T19:10:00Z"
+  },
+  {
+    "_id": "reserva_005",
+    "usuarioId": "usuario_005",
+    "canchaId": "cancha_006",
+    "complejoId": "complejo_004",
+    "fecha": "2026-10-14",
+    "horario": {
+      "inicio": "17:00",
+      "fin": "18:00"
+    },
+    "cancha": {
+      "nombre": "Cancha Vías 1",
+      "deporte": "FUTBOL",
+      "tipo": "FUTBOL_5"
+    },
+    "complejo": {
+      "nombre": "La Estación Fútbol"
+    },
+    "precio": 12500,
+    "estado": "PENDIENTE",
+    "fechaCreacion": "2026-10-07T09:30:00Z"
+  },
+  {
+    "_id": "reserva_006",
+    "usuarioId": "usuario_007",
+    "canchaId": "cancha_009",
+    "complejoId": "complejo_006",
+    "fecha": "2026-10-15",
+    "horario": {
+      "inicio": "19:00",
+      "fin": "20:00"
+    },
+    "cancha": {
+      "nombre": "Estadio Parquet 1",
+      "deporte": "BASQUET",
+      "tipo": "BASQUET_5X5"
+    },
+    "complejo": {
+      "nombre": "Estadio del Sol"
+    },
+    "precio": 19000,
+    "estado": "CONFIRMADA",
+    "pago": {
+      "metodo": "Mercado Pago",
+      "estadoPago": "SEÑA_ABONADA",
+      "senaAbonada": 9500,
+      "moneda": "ARS"
+    },
+    "fechaCreacion": "2026-10-07T12:15:00Z"
+  },
+  {
+    "_id": "reserva_007",
+    "usuarioId": "usuario_008",
+    "canchaId": "cancha_005",
+    "complejoId": "complejo_003",
+    "fecha": "2026-10-16",
+    "horario": {
+      "inicio": "22:00",
+      "fin": "23:00"
+    },
+    "cancha": {
+      "nombre": "Cancha Sur F5",
+      "deporte": "FUTBOL",
+      "tipo": "FUTBOL_5"
+    },
+    "complejo": {
+      "nombre": "Arena Sur Club"
+    },
+    "precio": 16500,
+    "estado": "CONFIRMADA",
+    "fechaCreacion": "2026-10-08T10:00:00Z"
+  },
+  {
+    "_id": "reserva_008",
+    "usuarioId": "usuario_004",
+    "canchaId": "cancha_007",
+    "complejoId": "complejo_005",
+    "fecha": "2026-10-17",
+    "horario": {
+      "inicio": "20:00",
+      "fin": "21:00"
+    },
+    "cancha": {
+      "nombre": "Cumbres F7 Norte",
+      "deporte": "FUTBOL",
+      "tipo": "FUTBOL_7"
+    },
+    "complejo": {
+      "nombre": "Cumbres Pádel & Fútbol"
+    },
+    "precio": 22500,
+    "estado": "CANCELADA",
+    "cancelacion": {
+      "motivo": "Cambio de horario por lluvia",
+      "canceladoPor": "CLIENTE",
+      "fechaCancelacion": "2026-10-16T15:00:00Z"
+    },
+    "fechaCreacion": "2026-10-08T18:20:00Z"
+  },
+  {
+    "_id": "reserva_009",
+    "usuarioId": "usuario_010",
+    "canchaId": "cancha_008",
+    "complejoId": "complejo_005",
+    "fecha": "2026-10-18",
+    "horario": {
+      "inicio": "18:00",
+      "fin": "19:00"
+    },
+    "cancha": {
+      "nombre": "Cumbres Pádel 2",
+      "deporte": "PADEL",
+      "tipo": "PADEL_DOBLES"
+    },
+    "complejo": {
+      "nombre": "Cumbres Pádel & Fútbol"
+    },
+    "precio": 15500,
+    "estado": "CONFIRMADA",
+    "fechaCreacion": "2026-10-09T11:40:00Z"
+  },
+  {
+    "_id": "reserva_010",
+    "usuarioId": "usuario_002",
+    "canchaId": "cancha_011",
+    "complejoId": "complejo_010",
+    "fecha": "2026-10-19",
+    "horario": {
+      "inicio": "20:00",
+      "fin": "21:00"
+    },
+    "cancha": {
+      "nombre": "Quinta Indoor F5",
+      "deporte": "FUTBOL",
+      "tipo": "FUTBOL_5"
+    },
+    "complejo": {
+      "nombre": "Club Deportivo Quinta Sección"
+    },
+    "precio": 17500,
+    "estado": "CANCELADA",
+    "cancelacion": {
+      "motivo": "Lesión de jugador titular",
+      "canceladoPor": "CLIENTE",
+      "fechaCancelacion": "2026-10-18T21:10:00Z"
+    },
+    "fechaCreacion": "2026-10-09T14:55:00Z"
+  },
+  {
+    "_id": "reserva_prueba_eliminar",
+    "usuarioId": "usuario_010",
+    "canchaId": "cancha_010",
+    "complejoId": "complejo_007",
+    "fecha": "2026-10-25",
+    "horario": {
+      "inicio": "15:00",
+      "fin": "16:00"
+    },
+    "cancha": {
+      "nombre": "Verde Norte A",
+      "deporte": "FUTBOL",
+      "tipo": "FUTBOL_5"
+    },
+    "complejo": {
+      "nombre": "Cancha Verde Norte"
+    },
+    "precio": 12000,
+    "estado": "PRUEBA_TEST",
+    "esRegistroDePrueba": true,
+    "fechaCreacion": "2026-10-09T15:00:00Z"
+  }
+]

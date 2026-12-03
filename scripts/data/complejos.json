@@ -1,0 +1,194 @@
+[
+  {
+    "_id": "complejo_001",
+    "nombre": "Complejo Deportivo Los Andes",
+    "descripcion": "Predio urbano con canchas de fútbol 5, fútbol 7 y pádel iluminadas.",
+    "direccion": {
+      "calle": "Av. Los Deportes",
+      "numero": 1500,
+      "ciudad": "Mendoza",
+      "provincia": "Mendoza"
+    },
+    "contacto": {
+      "telefono": "2615001001",
+      "email": "contacto.losandes@ejemplo.test"
+    },
+    "servicios": ["Estacionamiento", "Vestuario", "Iluminación", "Bar", "Wifi"],
+    "estacionamientoDetalle": {
+      "gratuito": true,
+      "capacidadVehiculos": 35,
+      "vigilado": true
+    },
+    "horarioAtencion": {
+      "apertura": "09:00",
+      "cierre": "23:30"
+    },
+    "activo": true
+  },
+  {
+    "_id": "complejo_002",
+    "nombre": "Predio Parque Central",
+    "descripcion": "Canchas profesionales de césped sintético en pleno centro.",
+    "direccion": {
+      "calle": "Calle Parque Norte",
+      "numero": 420,
+      "ciudad": "Mendoza",
+      "provincia": "Mendoza"
+    },
+    "contacto": {
+      "telefono": "2615001002",
+      "email": "info.parquecentral@ejemplo.test"
+    },
+    "servicios": ["Estacionamiento", "Vestuario", "Iluminación", "Quincho"],
+    "estacionamientoDetalle": {
+      "gratuito": false,
+      "capacidadVehiculos": 20,
+      "vigilado": true
+    },
+    "activo": true
+  },
+  {
+    "_id": "complejo_003",
+    "nombre": "Arena Sur Club",
+    "descripcion": "Complejo multideporte de pádel blindex y fútbol 5.",
+    "direccion": {
+      "calle": "Boulevard Oeste",
+      "numero": 880,
+      "ciudad": "Godoy Cruz",
+      "provincia": "Mendoza"
+    },
+    "contacto": {
+      "telefono": "2615001003",
+      "email": "arena.sur@ejemplo.test"
+    },
+    "servicios": ["Iluminación", "Vestuario", "Bar", "Alquiler de equipamiento"],
+    "activo": true
+  },
+  {
+    "_id": "complejo_004",
+    "nombre": "La Estación Fútbol",
+    "descripcion": "Canchas rápidas de fútbol 5 de barrio.",
+    "direccion": {
+      "calle": "Pasaje Vías",
+      "numero": 115,
+      "ciudad": "Guaymallén",
+      "provincia": "Mendoza"
+    },
+    "contacto": {
+      "telefono": "2615001004",
+      "email": "estacion.futbol@ejemplo.test"
+    },
+    "servicios": ["Iluminación", "Bebidas"],
+    "activo": true
+  },
+  {
+    "_id": "complejo_005",
+    "nombre": "Cumbres Pádel & Fútbol",
+    "descripcion": "Predio moderno con canchas cubiertas y parrillas.",
+    "direccion": {
+      "calle": "Ruta Sur Km",
+      "numero": 14,
+      "ciudad": "Mendoza",
+      "provincia": "Mendoza"
+    },
+    "contacto": {
+      "telefono": "2615001005",
+      "email": "cumbres@ejemplo.test"
+    },
+    "servicios": ["Estacionamiento", "Vestuario", "Iluminación", "Bar", "Parrillas", "Duchas"],
+    "horarioAtencion": {
+      "apertura": "08:00",
+      "cierre": "00:00"
+    },
+    "activo": true
+  },
+  {
+    "_id": "complejo_006",
+    "nombre": "Estadio del Sol",
+    "descripcion": "Canchas de fútbol 7 y básquet techado.",
+    "direccion": {
+      "calle": "Av. Sol Naciente",
+      "numero": 2340,
+      "ciudad": "Luján de Cuyo",
+      "provincia": "Mendoza"
+    },
+    "contacto": {
+      "telefono": "2615001006",
+      "email": "estadiodelsol@ejemplo.test"
+    },
+    "servicios": ["Estacionamiento", "Vestuario", "Iluminación"],
+    "activo": true
+  },
+  {
+    "_id": "complejo_007",
+    "nombre": "Cancha Verde Norte",
+    "descripcion": "Complejo económico con dos canchas sintéticas descubiertas.",
+    "direccion": {
+      "calle": "Calle Sauce",
+      "numero": 605,
+      "ciudad": "Las Heras",
+      "provincia": "Mendoza"
+    },
+    "contacto": {
+      "telefono": "2615001007",
+      "email": "verde.norte@ejemplo.test"
+    },
+    "servicios": ["Iluminación", "Vestuario"],
+    "activo": true
+  },
+  {
+    "_id": "complejo_008",
+    "nombre": "Maipú Sport Center",
+    "descripcion": "Centro deportivo con canchas de fútbol, pádel y cantina.",
+    "direccion": {
+      "calle": "Av. Olivos",
+      "numero": 950,
+      "ciudad": "Maipú",
+      "provincia": "Mendoza"
+    },
+    "contacto": {
+      "telefono": "2615001008",
+      "email": "maipu.sport@ejemplo.test"
+    },
+    "servicios": ["Estacionamiento", "Vestuario", "Iluminación", "Bar"],
+    "activo": true
+  },
+  {
+    "_id": "complejo_009",
+    "nombre": "Complejo Renovación Oeste",
+    "descripcion": "Predio temporalmente cerrado por recambio integral de césped.",
+    "direccion": {
+      "calle": "Calle Cipreses",
+      "numero": 310,
+      "ciudad": "Mendoza",
+      "provincia": "Mendoza"
+    },
+    "contacto": {
+      "telefono": "2615001009",
+      "email": "renovacion.oeste@ejemplo.test"
+    },
+    "servicios": ["Vestuario"],
+    "activo": false,
+    "mantenimiento": {
+      "motivo": "Recambio de alfombra sintética y tableros eléctricos",
+      "fechaEstimadaReapertura": "2027-01-15"
+    }
+  },
+  {
+    "_id": "complejo_010",
+    "nombre": "Club Deportivo Quinta Sección",
+    "descripcion": "Canchas céntricas de fácil acceso y reserva online.",
+    "direccion": {
+      "calle": "Av. Arboleda",
+      "numero": 712,
+      "ciudad": "Mendoza",
+      "provincia": "Mendoza"
+    },
+    "contacto": {
+      "telefono": "2615001010",
+      "email": "quintaseccion@ejemplo.test"
+    },
+    "servicios": ["Vestuario", "Iluminación", "Bar"],
+    "activo": true
+  }
+]

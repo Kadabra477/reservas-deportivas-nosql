@@ -1,0 +1,47 @@
+# Java / Maven / Spring Boot (Fase 1)
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+out/
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment & Secretos (NUNCA subir contraseñas reales)
+.env
+.env.local
+
+# Node.js
+node_modules/
+dist/
+build/
+*.map
+
+# MongoDB Replica Set local, datos y keyFile (NUNCA subir keyFile real a GitHub)
+keyFile
+*.key
+config/*.key
+config/keyFile*
+config/mongod-local-*.conf
+/mongo-rs/
+/rs-data/
+*.pid
+!/scripts/data/
+
+# Otros
+*.swp

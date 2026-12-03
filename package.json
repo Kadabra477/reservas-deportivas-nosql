@@ -1,0 +1,12 @@
+{
+  "name": "reservas-deportivas-nosql",
+  "version": "1.0.0",
+  "description": "Proyecto Integrador Final Bases de Datos III - Sistema de Reservas de Complejos Deportivos en MongoDB (Replica Set, MQL, Transacciones ACID y Seguridad)",
+  "scripts": {
+    "failover": "node scripts/insercion-continua.js",
+    "transaccion": "node scripts/transaccion.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.12.0"
+  }
+}

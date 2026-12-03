@@ -1,0 +1,174 @@
+[
+  {
+    "_id": "cancha_001",
+    "complejoId": "complejo_001",
+    "nombre": "Cancha 1 - Principal",
+    "deporte": "FUTBOL",
+    "tipo": "FUTBOL_5",
+    "capacidad": 10,
+    "precioHora": 18000,
+    "caracteristicas": ["Césped sintético", "Iluminación", "Vestuario", "Gradas"],
+    "especificacionesCancha": {
+      "medidasMetros": "25x15",
+      "tipoCesped": "Monofilamento 50mm",
+      "techoCerrado": false
+    },
+    "activa": true,
+    "cantidadReservas": 14
+  },
+  {
+    "_id": "cancha_002",
+    "complejoId": "complejo_001",
+    "nombre": "Cancha 2 - Techada",
+    "deporte": "FUTBOL",
+    "tipo": "FUTBOL_5",
+    "capacidad": 10,
+    "precioHora": 21000,
+    "caracteristicas": ["Césped sintético", "Iluminación", "Techo", "Vestuario"],
+    "especificacionesCancha": {
+      "medidasMetros": "26x16",
+      "tipoCesped": "Monofilamento caucho",
+      "techoCerrado": true
+    },
+    "activa": true,
+    "cantidadReservas": 9
+  },
+  {
+    "_id": "cancha_003",
+    "complejoId": "complejo_002",
+    "nombre": "Cancha Central F7",
+    "deporte": "FUTBOL",
+    "tipo": "FUTBOL_7",
+    "capacidad": 14,
+    "precioHora": 24000,
+    "caracteristicas": ["Césped sintético", "Iluminación", "Vestuario"],
+    "especificacionesCancha": {
+      "medidasMetros": "45x25",
+      "tipoCesped": "FIFA Quality",
+      "techoCerrado": false
+    },
+    "activa": true,
+    "cantidadReservas": 22
+  },
+  {
+    "_id": "cancha_004",
+    "complejoId": "complejo_003",
+    "nombre": "Pádel Cristal 1",
+    "deporte": "PADEL",
+    "tipo": "PADEL_DOBLES",
+    "capacidad": 4,
+    "precioHora": 14000,
+    "caracteristicas": ["Blindex", "Iluminación", "Vestuario"],
+    "especificacionesCancha": {
+      "tipoPared": "Blindex 12mm",
+      "superficie": "Moqueta azul WPT",
+      "iluminacionLed": true
+    },
+    "alquilerPaletas": true,
+    "activa": true,
+    "cantidadReservas": 18
+  },
+  {
+    "_id": "cancha_005",
+    "complejoId": "complejo_003",
+    "nombre": "Cancha Sur F5",
+    "deporte": "FUTBOL",
+    "tipo": "FUTBOL_5",
+    "capacidad": 10,
+    "precioHora": 16500,
+    "caracteristicas": ["Césped sintético", "Iluminación", "Bar cercano"],
+    "activa": true,
+    "cantidadReservas": 11
+  },
+  {
+    "_id": "cancha_006",
+    "complejoId": "complejo_004",
+    "nombre": "Cancha Vías 1",
+    "deporte": "FUTBOL",
+    "tipo": "FUTBOL_5",
+    "capacidad": 10,
+    "precioHora": 12500,
+    "caracteristicas": ["Césped sintético", "Red de contención"],
+    "activa": true,
+    "cantidadReservas": 7
+  },
+  {
+    "_id": "cancha_007",
+    "complejoId": "complejo_005",
+    "nombre": "Cumbres F7 Norte",
+    "deporte": "FUTBOL",
+    "tipo": "FUTBOL_7",
+    "capacidad": 14,
+    "precioHora": 22500,
+    "caracteristicas": ["Césped sintético", "Iluminación", "Parrillas"],
+    "activa": true,
+    "cantidadReservas": 15
+  },
+  {
+    "_id": "cancha_008",
+    "complejoId": "complejo_005",
+    "nombre": "Cumbres Pádel 2",
+    "deporte": "PADEL",
+    "tipo": "PADEL_DOBLES",
+    "capacidad": 4,
+    "precioHora": 15500,
+    "caracteristicas": ["Blindex", "Iluminación", "Techo"],
+    "especificacionesCancha": {
+      "tipoPared": "Blindex panorámico",
+      "superficie": "Césped texturizado",
+      "iluminacionLed": true
+    },
+    "alquilerPaletas": true,
+    "activa": true,
+    "cantidadReservas": 12
+  },
+  {
+    "_id": "cancha_009",
+    "complejoId": "complejo_006",
+    "nombre": "Estadio Parquet 1",
+    "deporte": "BASQUET",
+    "tipo": "BASQUET_5X5",
+    "capacidad": 10,
+    "precioHora": 19000,
+    "caracteristicas": ["Parquet profesional", "Iluminación", "Tablero electrónico"],
+    "activa": true,
+    "cantidadReservas": 8
+  },
+  {
+    "_id": "cancha_010",
+    "complejoId": "complejo_007",
+    "nombre": "Verde Norte A",
+    "deporte": "FUTBOL",
+    "tipo": "FUTBOL_5",
+    "capacidad": 10,
+    "precioHora": 12000,
+    "caracteristicas": ["Césped sintético", "Iluminación"],
+    "activa": true,
+    "cantidadReservas": 5
+  },
+  {
+    "_id": "cancha_011",
+    "complejoId": "complejo_010",
+    "nombre": "Quinta Indoor F5",
+    "deporte": "FUTBOL",
+    "tipo": "FUTBOL_5",
+    "capacidad": 10,
+    "precioHora": 17500,
+    "caracteristicas": ["Césped sintético", "Iluminación", "Vestuario"],
+    "activa": true,
+    "cantidadReservas": 10
+  },
+  {
+    "_id": "cancha_012",
+    "complejoId": "complejo_009",
+    "nombre": "Cancha Oeste En Obra",
+    "deporte": "FUTBOL",
+    "tipo": "FUTBOL_5",
+    "capacidad": 10,
+    "precioHora": 13500,
+    "caracteristicas": ["Césped sintético"],
+    "observacionMantenimiento": "Cambio de luminaria LED y base elástica",
+    "activa": false,
+    "cantidadReservas": 3
+  }
+]
